@@ -1,0 +1,75 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< com.edulearn:quizapp >------------------------
+[INFO] Building Quiz and Assessment Platform 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ quizapp ---
+[INFO] Deleting E:\edulearn\backend\target
+[INFO] 
+[INFO] >>> spring-boot:3.2.3:run (default-cli) > test-compile @ quizapp >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ quizapp ---
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ quizapp ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 33 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ quizapp ---
+[INFO] skip non existing resourceDirectory E:\edulearn\backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ quizapp ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.2.3:run (default-cli) < test-compile @ quizapp <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.3:run (default-cli) @ quizapp ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.3)
+
+2026-04-24T22:21:52.391+05:30  INFO 29904 --- [           main] com.quizapp.QuizAppApplication           : Starting QuizAppApplication using Java 17.0.18 with PID 29904 (E:\edulearn\backend\target\classes started by kartikey in E:\edulearn\backend)
+2026-04-24T22:21:52.393+05:30  INFO 29904 --- [           main] com.quizapp.QuizAppApplication           : The following 1 profile is active: "dev"
+2026-04-24T22:21:53.096+05:30  INFO 29904 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-24T22:21:53.114+05:30  INFO 29904 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12 ms. Found 0 JPA repository interfaces.
+2026-04-24T22:21:53.690+05:30  INFO 29904 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-24T22:21:53.697+05:30  INFO 29904 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-24T22:21:53.697+05:30  INFO 29904 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+2026-04-24T22:21:53.741+05:30  INFO 29904 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2026-04-24T22:21:53.741+05:30  INFO 29904 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1312 ms
+2026-04-24T22:21:53.833+05:30  INFO 29904 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-24T22:21:53.960+05:30  INFO 29904 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:quizapp user=SA
+2026-04-24T22:21:53.961+05:30  INFO 29904 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-24T22:21:53.969+05:30  INFO 29904 --- [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:quizapp'
+2026-04-24T22:21:54.114+05:30  INFO 29904 --- [           main] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-04-24T22:21:54.114+05:30  INFO 29904 --- [           main] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-04-24T22:21:54.114+05:30  INFO 29904 --- [           main] o.f.c.internal.license.VersionPrinter    : 
+2026-04-24T22:21:54.146+05:30  INFO 29904 --- [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:h2:mem:quizapp (H2 2.2)
+2026-04-24T22:21:54.157+05:30  WARN 29904 --- [           main] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: H2 2.2.224 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.220.
+2026-04-24T22:21:54.179+05:30  INFO 29904 --- [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-04-24T22:21:54.180+05:30  INFO 29904 --- [           main] o.f.core.internal.command.DbValidate     : Successfully validated 1 migration (execution time 00:00.012s)
+2026-04-24T22:21:54.186+05:30  INFO 29904 --- [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-04-24T22:21:54.205+05:30  INFO 29904 --- [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-04-24T22:21:54.214+05:30  INFO 29904 --- [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - init schema"
+2026-04-24T22:21:54.236+05:30  INFO 29904 --- [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 1 migration to schema "public", now at version v1 (execution time 00:00.013s)
+2026-04-24T22:21:54.328+05:30  INFO 29904 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-24T22:21:54.366+05:30  INFO 29904 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-04-24T22:21:54.394+05:30  INFO 29904 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-24T22:21:54.554+05:30  INFO 29904 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-24T22:21:54.837+05:30  INFO 29904 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-24T22:21:54.840+05:30  INFO 29904 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-24T22:21:55.083+05:30  WARN 29904 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-24T22:21:55.639+05:30  INFO 29904 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+2026-04-24T22:21:55.746+05:30  INFO 29904 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6b7a0f18, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@188058fb, org.springframework.security.web.context.SecurityContextHolderFilter@7a7bb083, org.springframework.security.web.header.HeaderWriterFilter@24b4f4a, org.springframework.security.web.authentication.logout.LogoutFilter@1d982fbe, com.quizapp.security.JwtAuthFilter@561d88ee, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@78c5ef58, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@35e7fcf2, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@914ab92, org.springframework.security.web.session.SessionManagementFilter@220a5163, org.springframework.security.web.access.ExceptionTranslationFilter@3a89226e, org.springframework.security.web.access.intercept.AuthorizationFilter@69c6e5]
+2026-04-24T22:21:56.388+05:30  INFO 29904 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/api'
+2026-04-24T22:21:56.413+05:30  INFO 29904 --- [           main] com.quizapp.QuizAppApplication           : Started QuizAppApplication in 4.302 seconds (process running for 4.554)
